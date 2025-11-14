@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="vi" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Thanh xuân 9A7</title>
+    <link rel="shortcut icon" href="./rose.png">
+    <link rel="stylesheet" href="https://use.typekit.net/eqx3jwb.css">
+    <link rel="stylesheet" type="text/css" href="./style.css">
+
+    <!-- FONT AWESOME -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js" crossorigin="anonymous"></script>
+
+    <script>
+        document.documentElement.className = "js";
+        var supportsCssVars = function() {
+            var e,t=document.createElement("style");
+            t.innerHTML="root: { --tmp-var: bold; }";
+            document.head.appendChild(t);
+            e=!!(window.CSS && window.CSS.supports && window.CSS.supports("font-weight","var(--tmp-var)"));
+            t.parentNode.removeChild(t);
+            return e;
+        };
+        supportsCssVars() || alert("Please view this demo in a modern browser that supports CSS Variables.");
+    </script>
+
+    <!-- 🎨 MINI PLAYER – MÀU DA -->
+    <style>
+        .mini-player {
+            position: fixed;
+            right: 22px;
+            bottom: 22px;
+            z-index: 9999;
+            border: 1px solid rgba(180,140,110,0.25);
+            border-radius: 16px;
+            background: #f7e4d8;
+            color: #5a4335;
+            box-shadow: 0 12px 32px rgba(160,120,90,0.25);
+            backdrop-filter: blur(6px);
+            display: none;
+            transition: 0.3s;
+        }
+        .mini-player[data-min="1"] { width: 56px; height: 56px; overflow: hidden; }
+        .mini-player[data-min="0"] { width: 300px; }
+
+        .mini-fab {
+            width: 56px; height: 56px;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            display: grid;
+            place-items: center;
+        }
+        .fab-inner {
+            width: 40px; height: 40px;
+            border-radius: 12px;
+            background: linear-gradient(135deg,#eac9b8,#d9b39e);
+            display: grid;
+            place-items: center;
+            color: white;
+            font-size: 20px;
+            box-shadow: 0 6px 14px rgba(160,120,90,0.35);
+        }
+
+        .mini-panel { padding: 12px; display: none; }
+        .mini-player[data-min="0"] .mini-panel { display: block; }
+
+        .mini-head {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .mini-title {
+            font-weight: bold;
+            color: #6b4c39;
+        }
+        .mini-close {
+            margin-left: auto;
+            border: none;
+            background: transparent;
+            font-size: 20px;
+            color: #6b4c39;
+            cursor: pointer;
+        }
+
+        .mini-seek input[type="range"] {
+            width: 100%;
+            accent-color: #c08f70;
+        }
+
+        .mini-ctrls {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-top: 8px;
+        }
+        .mini-btn {
+            width: 38px; height: 38px;
+            border-radius: 10px;
+            border: 1px solid #d5b7a6;
+            background: #eed5c8;
+            color: #6b4c39;
+            font-size: 18px;
+            display: grid;
+            place-items: center;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+        .mini-btn:hover {
+            background: #e6c6b7;
+        }
+        .mini-vol {
+            margin-left: auto;
+            width: 110px;
+            accent-color: #c08f70;
+        }
+    </style>
+</head>
+
+<body class="demo-1 loading">
+    <main>
+        <div class="message">Please view this demo on a desktop to see the effect.</div>
+        <div class="frame"></div>
+
+        <div class="content">
+            <div class="grid">
+                <div class="grid__item pos-2"><div class="grid__item-img" style="background-image:url(./img/img1.png);"></div></div>
+                <div class="grid__item pos-3"><div class="grid__item-img" style="background-image:url(./img/img3.jpg);"></div></div>
+                <div class="grid__item pos-4"><div class="grid__item-img" style="background-image:url(./img/img4.jpg);"></div></div>
+                <div class="grid__item pos-1"><div class="grid__item-img" style="background-image:url(./img/img2.jpg);"></div></div>
+                <div class="grid__item pos-5"><div class="grid__item-img" style="background-image:url(./img/img5.jpg);"></div></div>
+                <div class="grid__item pos-6"><div class="grid__item-img" style="background-image:url(./img/img6.jpg);"></div></div>
+                <div class="grid__item pos-7"><div class="grid__item-img" style="background-image:url(./img/img7.jpg);"></div></div>
+                <div class="grid__item pos-8"><div class="grid__item-img" style="background-image:url(./img/img8.jpg);"></div></div>
+                <div class="grid__item pos-9"><div class="grid__item-img" style="background-image:url(./img/img9.jpg);"></div></div>
+                <div class="grid__item pos-10"><div class="grid__item-img" style="background-image:url(./img/img10.png);"></div></div>
+            </div>
+
+            <h2 class="content__title no-select"><span>9A7</span></h2>
+
+            <h2 class="content__title no-select">
+                <span class="content__title-sub">Tuổi thanh xuân cũng như mây trời.</span>
+                <span class="content__title-sub">Vốn dĩ chẳng thể nào níu giữ nổi.</span>
+            </h2>
+        </div>
+    </main>
+
+    <svg class="cursor" width="80" height="80" viewBox="0 0 80 80">
+        <circle class="cursor__inner" cx="40" cy="40" r="20"></circle>
+    </svg>
+
+    <script src="./script.js"></script>
+
+    <!-- 🎵 MINI PLAYER -->
+    <div class="mini-player" id="mini" data-min="1">
+        <button class="mini-fab" id="miniFab">
+            <span class="fab-inner">
+                <i class="fa-solid fa-music"></i>
+            </span>
+        </button>
+
+        <div class="mini-panel">
+            <div class="mini-head">
+                <span class="mini-title">Nhạc nền</span>
+                <button class="mini-close" id="btnClose">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="mini-seek">
+                <input type="range" id="seek" min="0" max="100" value="0">
+            </div>
+
+            <div class="mini-ctrls">
+                <button class="mini-btn" id="btnPlay">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+
+                <button class="mini-btn" id="btnMute">
+                    <i class="fa-solid fa-volume-high"></i>
+                </button>
+
+                <input class="mini-vol" type="range" id="vol" min="0" max="1" step="0.01" value="0.6">
+            </div>
+        </div>
+
+        <audio id="audio" preload="auto">
+            <source src="./audio/nhac.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <!-- 🎵 MINI PLAYER SCRIPT -->
+    <script>
+        (function miniPlayer() {
+          const $ = (s, r = document) => r.querySelector(s);
+          const audio = $("#audio"),
+            btnP = $("#btnPlay"),
+            btnM = $("#btnMute"),
+            seek = $("#seek"),
+            vol = $("#vol"),
+            card = $("#mini"),
+            btnC = $("#btnClose"),
+            fab = $("#miniFab");
+
+          audio.volume = 0.6;
+
+          btnP.addEventListener("click", () => {
+            if (audio.paused) {
+              audio.play();
+              btnP.innerHTML = '<i class="fa-solid fa-pause"></i>';
+            } else {
+              audio.pause();
+              btnP.innerHTML = '<i class="fa-solid fa-play"></i>';
+            }
+          });
+
+          btnM.addEventListener("click", () => {
+            audio.muted = !audio.muted;
+            btnM.innerHTML = audio.muted
+              ? '<i class="fa-solid fa-volume-xmark"></i>'
+              : '<i class="fa-solid fa-volume-high"></i>';
+          });
+
+          vol.addEventListener("input", () => (audio.volume = parseFloat(vol.value)));
+
+          audio.addEventListener("timeupdate", () => {
+            if (audio.duration > 0)
+              seek.value = (audio.currentTime / audio.duration) * 100;
+          });
+
+          seek.addEventListener("input", () => {
+            if (audio.duration > 0)
+              audio.currentTime = (seek.value / 100) * audio.duration;
+          });
+
+          btnC.addEventListener("click", () => card.dataset.min = "1");
+          fab.addEventListener("click", () => card.dataset.min = "0");
+
+          mini.style.display = "block";
+        })();
+    </script>
+</body>
+</html>
